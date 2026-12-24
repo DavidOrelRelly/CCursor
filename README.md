@@ -208,3 +208,12 @@ void givenApi_whenCreateOrder_thenPersisted() {
     assertEquals(201, resp.getStatusCode().value());
 }
 ```
+
+
+## 🙏 Acknowledgements
+Thanks to these awesome open-source projects:
+- https://github.com/xxx/xxx
+- https://github.com/xxx/xxx
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
